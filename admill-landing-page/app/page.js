@@ -81,12 +81,12 @@ const solutions = [
 ];
 
 const industries = [
-  ["Mining & Resources", "Resilient power, monitoring, security and automation for demanding operating environments.", "/industries/mining"],
-  ["Manufacturing", "Electrical infrastructure, automation, controls and monitoring for production facilities.", "/industries/manufacturing"],
-  ["Commercial Buildings", "Integrated electrical, BMS, security and energy systems for modern facilities.", "/industries/commercial"],
-  ["Healthcare", "Critical power, life safety, security and building systems where reliability matters.", "/industries/healthcare"],
-  ["Education", "Campus-wide power, connectivity, security, automation and monitoring solutions.", "/industries/education"],
-  ["Hospitality", "Guest safety, access, BMS and energy systems engineered around operational efficiency.", "/industries/hospitality"]
+  ["Mining & Resources", "Resilient power, monitoring, security and automation for demanding operating environments.", "/industries/mining", "/mining.jpg"],
+  ["Manufacturing", "Electrical infrastructure, automation, controls and monitoring for production facilities.", "/industries/manufacturing", "/manufacturing.jpg"],
+  ["Commercial Buildings", "Integrated electrical, BMS, security and energy systems for modern facilities.", "/industries/commercial", "/commercial.jpg"],
+  ["Healthcare", "Critical power, life safety, security and building systems where reliability matters.", "/industries/healthcare", "/healthcare.jpg"],
+  ["Education", "Campus-wide power, connectivity, security, automation and monitoring solutions.", "/industries/education", null],
+  ["Hospitality", "Guest safety, access, BMS and energy systems engineered around operational efficiency.", "/industries/hospitality", null]
 ];
 
 const process = [
@@ -233,7 +233,7 @@ export default function HomePage() {
               {[
                 ["Switchgear and distribution", "electrical-switchroom.jpg", "/electrical-switchroom.jpg"],
                 ["Solar and battery storage", "solar-storage.jpg", "/solar-storage.jpg"],
-                ["Control rooms and BMS", "bms-control-room.jpg", null]
+                ["Control rooms and BMS", "bms-control-room.jpg", "/bms-control-room.jpg"]
               ].map(([label, hint, src]) => <figure key={hint}><Media src={src} alt={label} label={label} hint={hint} ratio="4/3" tone="dark" /><figcaption className="mt-4 text-sm font-semibold">{label}</figcaption></figure>)}
             </div>
           </div>
@@ -243,7 +243,7 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="max-w-3xl mb-14"><p className="text-accent-red font-bold uppercase tracking-widest text-sm mb-3">Industries</p><h2 className="text-4xl lg:text-5xl font-bold mb-5">Built for environments where reliability matters.</h2><p className="text-white/65 text-lg">Our approach adapts to the operational, safety and continuity requirements of each facility.</p></div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {industries.map(([title, text, href]) => <Link href={href} key={title} className="group"><Media label={title} hint={`${href.split("/").pop()}.jpg`} ratio="3/2" tone="dark" imgClassName="object-cover transition-transform duration-500 group-hover:scale-105" /><h3 className="mt-5 text-xl font-bold group-hover:text-red-300">{title}</h3><p className="mt-3 text-white/60 leading-relaxed">{text}</p><span className="mt-4 inline-block text-sm font-semibold">View sector capability →</span></Link>)}
+              {industries.map(([title, text, href, src]) => <Link href={href} key={title} className="group"><Media src={src} alt={title} label={title} hint={`${href.split("/").pop()}.jpg`} ratio="3/2" tone="dark" imgClassName="object-cover transition-transform duration-500 group-hover:scale-105" /><h3 className="mt-5 text-xl font-bold group-hover:text-red-300">{title}</h3><p className="mt-3 text-white/60 leading-relaxed">{text}</p><span className="mt-4 inline-block text-sm font-semibold">View sector capability →</span></Link>)}
             </div>
           </div>
         </section>

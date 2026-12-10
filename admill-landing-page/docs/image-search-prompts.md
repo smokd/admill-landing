@@ -139,30 +139,20 @@ matching query in section 1; existing assets need no search.
 - `lead-lag-controllers.jpg` — Lead & Lag Controllers hero
 - `industrial-automation.jpg` — Industrial Automation hero
 - `systems-integration.jpg` — Systems Integration hero
+- `building-automation.jpg` — Building Automation & BMS hero
+- `asset-tracking.jpg` — Asset Tracking hero
+- `mining.jpg` — Mining & Resources hero + homepage card
+- `manufacturing.jpg` — Manufacturing hero + homepage card
+- `commercial.jpg` — Commercial Buildings hero + homepage card
+- `healthcare.jpg` — Healthcare hero + homepage card
+- `bms-control-room.jpg` — homepage "In the field" card
 
-### Still placeholders — solution page heroes (2)
+### Still placeholders — industries (2, reused on homepage cards)
 
 | Filename | Used by | Query |
 | --- | --- | --- |
-| `building-automation.jpg` | `/solutions/building-automation` | Building automation |
-| `asset-tracking.jpg` | `/solutions/asset-tracking` | Asset tracking |
-
-### Still placeholders — industries (6, reused on homepage cards)
-
-| Filename | Used by | Query |
-| --- | --- | --- |
-| `mining.jpg` | `/industries/mining` + homepage card | Mining |
-| `manufacturing.jpg` | `/industries/manufacturing` + homepage card | Manufacturing |
-| `commercial.jpg` | `/industries/commercial` + homepage card | Commercial |
-| `healthcare.jpg` | `/industries/healthcare` + homepage card | Healthcare |
 | `education.jpg` | `/industries/education` + homepage card | Education |
 | `hospitality.jpg` | `/industries/hospitality` + homepage card | Hospitality |
-
-### Still placeholder — homepage gallery (1)
-
-| Filename | Used by | Query |
-| --- | --- | --- |
-| `bms-control-room.jpg` | homepage "In the field" → Control rooms & BMS | BMS control room |
 
 ### Existing — no action
 
@@ -170,7 +160,7 @@ matching query in section 1; existing assets need no search.
 - `hh.png`, `lds.jpg`, `turn.png`, `board.webp`, `mtgs.jpg`, `byd-600x338.webp` — project cards
 - Logos, favicons, app icons and the solution icon SVGs
 
-**Total unique files still needed: 9** (2 solution heroes + 6 industries + 1 gallery).
+**Total unique files still needed: 2** (`education.jpg`, `hospitality.jpg`).
 
 ---
 
