@@ -75,7 +75,6 @@ export default function Media({
 // instances can coexist without duplicate DOM ids.
 function MediaPlaceholder({
   label,
-  hint,
   tone,
 }: {
   label?: string;
@@ -85,8 +84,6 @@ function MediaPlaceholder({
   const dark = tone !== "light";
   const bg = dark ? "#0A1730" : "#F4F6F9";
   const line = dark ? "#22345A" : "#E0E0E0";
-  const ink = dark ? "#FFFFFF" : "#1A1A1A";
-  const muted = dark ? "rgba(255,255,255,0.55)" : "rgba(26,26,26,0.5)";
   const gold = "#C6A24B";
 
   const verticals = Array.from({ length: 9 }, (_, i) => (i + 1) * 120);
@@ -113,43 +110,6 @@ function MediaPlaceholder({
       <path d="M1052 48h100v100" fill="none" stroke={gold} strokeWidth="4" />
       <path d="M1152 752v100h-100" fill="none" stroke={gold} strokeWidth="4" />
       <path d="M148 852H48V752" fill="none" stroke={gold} strokeWidth="4" />
-
-      {label && (
-        <text
-          x="600"
-          y="450"
-          textAnchor="middle"
-          fill={ink}
-          fontFamily="Inter, system-ui, sans-serif"
-          fontSize="48"
-          fontWeight="600"
-        >
-          {label}
-        </text>
-      )}
-      {hint && (
-        <text
-          x="600"
-          y="510"
-          textAnchor="middle"
-          fill={muted}
-          fontFamily="Inter, system-ui, sans-serif"
-          fontSize="26"
-        >
-          {hint}
-        </text>
-      )}
-      <text
-        x="600"
-        y="820"
-        textAnchor="middle"
-        fill={muted}
-        fontFamily="Inter, system-ui, sans-serif"
-        fontSize="20"
-        letterSpacing="6"
-      >
-        ADMILL · IMAGE PENDING
-      </text>
     </svg>
   );
 }
