@@ -133,18 +133,18 @@ matching query in section 1; existing assets need no search.
 - `lora-telemetry-networks.jpg` — LoRa Telemetry hero
 - `electrical-switchroom.jpg` — homepage "In the field" card
 - `solar-storage.jpg` — homepage "In the field" card
+- `automatic-door-systems.jpg` — Automatic Door Systems hero
+- `electronic-security.jpg` — Electronic Security hero
+- `fire-life-safety.jpg` — Fire & Life Safety hero
+- `lead-lag-controllers.jpg` — Lead & Lag Controllers hero
+- `industrial-automation.jpg` — Industrial Automation hero
+- `systems-integration.jpg` — Systems Integration hero
 
-### Still placeholders — solution page heroes (8)
+### Still placeholders — solution page heroes (2)
 
 | Filename | Used by | Query |
 | --- | --- | --- |
 | `building-automation.jpg` | `/solutions/building-automation` | Building automation |
-| `industrial-automation.jpg` | `/solutions/industrial-automation` | Industrial automation |
-| `electronic-security.jpg` | `/solutions/electronic-security` | Electronic security |
-| `fire-life-safety.jpg` | `/solutions/fire-life-safety` | Fire & life safety |
-| `systems-integration.jpg` | `/solutions/systems-integration` | Systems integration |
-| `automatic-door-systems.jpg` | `/solutions/automatic-door-systems` | Automatic doors |
-| `lead-lag-controllers.jpg` | `/solutions/lead-lag-controllers` | Lead & lag controllers |
 | `asset-tracking.jpg` | `/solutions/asset-tracking` | Asset tracking |
 
 ### Still placeholders — industries (6, reused on homepage cards)
@@ -170,7 +170,7 @@ matching query in section 1; existing assets need no search.
 - `hh.png`, `lds.jpg`, `turn.png`, `board.webp`, `mtgs.jpg`, `byd-600x338.webp` — project cards
 - Logos, favicons, app icons and the solution icon SVGs
 
-**Total unique files still needed: 15** (8 solution heroes + 6 industries + 1 gallery).
+**Total unique files still needed: 9** (2 solution heroes + 6 industries + 1 gallery).
 
 ---
 
