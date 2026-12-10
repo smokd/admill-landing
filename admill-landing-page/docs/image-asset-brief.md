@@ -75,10 +75,10 @@ slot straight into the site.
 
 ### 7b. Asset tracking — `asset-tracking.jpg`
 - **Composition:** 4:3.
-- **Prompt:** Fleet telematics and asset-tracking installation — GPS tracking units, a vehicle
-  or plant equipment in a modern depot, with a monitoring dashboard (screen content not
-  readable) showing location maps and status. Technically credible hardware, restrained
-  navy-and-gold grading, clean professional composition.
+- **Prompt:** Warehouse asset-tracking installation — UHF RFID portal antennas and fixed
+  readers at a warehouse entrance, shelves of tagged inventory, and a technician using a
+  handheld UHF reader. Technically credible hardware, clean industrial environment,
+  restrained navy-and-gold grading, no readable labels or branding.
 
 ### 8. Project portfolio — individual images
 - **Composition:** 4:3 each, consistent premium colour grade across the set.

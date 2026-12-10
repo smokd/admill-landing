@@ -75,8 +75,8 @@ const solutions = [
   },
   {
     title: "Asset Tracking",
-    text: "GPS and telematics tracking for vehicles, plant and high-value equipment, with geofencing, reporting and alarm integration.",
-    tags: ["GPS Tracking", "Geofencing", "Telematics", "Fleet"], href: "/solutions/asset-tracking"
+    text: "UHF RFID portals, handheld readers and LoRa IoT sensors for warehouse inventory, asset registers and field equipment.",
+    tags: ["UHF RFID", "LoRa IoT", "Handheld Readers", "Inventory"], href: "/solutions/asset-tracking"
   }
 ];
 

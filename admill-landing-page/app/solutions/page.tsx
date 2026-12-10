@@ -18,7 +18,7 @@ const solutions = [
   ["Automatic Door Systems", "Automatic sliding, swing and revolving entrances with access-control and safety integration.", "/solutions/automatic-door-systems"],
   ["Lead & Lag Controllers", "Custom-built pump and compressor sequencing controllers engineered to the plant.", "/solutions/lead-lag-controllers"],
   ["LoRa Telemetry Networks", "Long-range wireless telemetry connecting remote assets to central monitoring.", "/solutions/lora-telemetry-networks"],
-  ["Asset Tracking", "GPS vehicle, plant and equipment tracking with geofencing, telematics and operational reporting.", "/solutions/asset-tracking"],
+  ["Asset Tracking", "UHF RFID, LoRa IoT and handheld tracking for warehouse inventory, asset registers and field equipment.", "/solutions/asset-tracking"],
 ];
 
 export default function SolutionsIndexPage() {

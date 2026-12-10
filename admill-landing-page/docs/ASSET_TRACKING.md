@@ -8,9 +8,13 @@
 
 ## 🎯 Objective
 
-Add **Asset Tracking** as a first-class engineering solution on the site — GPS and
-telematics tracking for vehicles, plant and high-value equipment — so Admill can
-position fleet/asset visibility alongside its existing security and monitoring services.
+Add **Asset Tracking** as a first-class engineering solution on the site, positioned
+around enterprise and warehouse tracking — **UHF RFID antennas and readers, handheld
+UHF stocktaking, and LoRa IoT asset tracking** — for warehouses, government
+departments, tobacco/agricultural operations and similar asset-heavy environments.
+
+GPS **vehicle tracking is deliberately demoted** to a supporting capability mentioned in
+the body copy, not a headline service.
 
 ---
 
@@ -30,18 +34,26 @@ included in `sitemap.xml`.
 `app/solutions/asset-tracking/page.tsx`
 
 1. **Hero** — dark background with `Media` placeholder (`asset-tracking.jpg`), headline
-   "Know where your assets are, and what they are doing.", intro copy and a
-   "Discuss a Tracking Requirement" CTA to `/#contact`.
-2. **Tracking capabilities** — 6 service cards:
-   - GPS vehicle and fleet tracking
-   - Equipment and plant tracking
-   - Geofencing and zone alerts
-   - Fuel and driver behaviour monitoring
-   - Telematics dashboards and reporting
-   - Security and alarm integration
-3. **Operating context** — "Visibility grounded in the fleet." section explaining the
-   operational value (location, utilisation, geofence breaches, cost visibility).
-4. **CTA panel** — "Need visibility across your fleet and equipment?" with a
+   "Track every asset, from the warehouse floor to the field.", UHF RFID / LoRa IoT
+   intro copy and a "Discuss an Asset Tracking Project" CTA to `/#contact`.
+2. **Asset tracking capabilities** — 6 service cards:
+   - UHF RFID antenna and reader systems
+   - Warehouse and store inventory visibility
+   - Handheld UHF stocktaking and audits
+   - LoRa IoT asset and sensor tracking
+   - Government asset registers and custody
+   - Yard, depot and field asset tracking
+3. **Operating context** — "Visibility from goods-in to dispatch." with a "Typical
+   environments" panel:
+   - Warehouses & distribution
+   - Government departments
+   - Tobacco & agriculture
+   - Retail & stores
+   - Manufacturing & plant
+   - Healthcare & institutions
+
+   Copy explicitly frames vehicle tracking as an optional supporting capability.
+4. **CTA panel** — "Need visibility across stores, sites and assets?" with a
    "Request Engineering Consultation" button to `/#contact`.
 
 The layout follows the existing `lora-telemetry-networks` / `electronic-security`
@@ -61,17 +73,16 @@ The solution is wired into every place solutions are listed:
 | `app/sitemap.ts` | Added `asset-tracking` slug |
 | `app/layout.tsx` | Added to the Service `OfferCatalog` structured data |
 | `components/related-solutions.tsx` | Added label mapping for cross-links from industry pages |
-| `public/icons/asset-tracking.svg` | Service icon (navy/gold, 24×24, 1.6px stroke) |
+| `public/icons/asset-tracking.svg` | Service icon — RFID tag (navy/gold, 24×24, 1.6px stroke) |
 | `docs/image-asset-brief.md` | Documented the pending `asset-tracking.jpg` hero image |
 
 ---
 
 ## 🔍 SEO
 
-- **Title**: `Asset Tracking & GPS Fleet Monitoring in Zimbabwe`
-- **Description**: GPS vehicle and equipment tracking, geofencing, fuel and driver
-  monitoring, telematics dashboards and alarm integration for fleets and remote assets
-  in Zimbabwe.
+- **Title**: `Asset Tracking & RFID Systems in Zimbabwe`
+- **Description**: UHF RFID, LoRa IoT and handheld asset-tracking systems for
+  warehouses, government departments, tobacco and agricultural operations in Zimbabwe.
 - **Canonical**: `/solutions/asset-tracking`
 - **Structured data**: listed in `app/layout.tsx` → `schema-services` OfferCatalog.
 
@@ -93,6 +104,7 @@ The hero currently renders the branded blueprint placeholder via
 
 - **Services**: edit the `services` array at the top of
   `app/solutions/asset-tracking/page.tsx`.
+- **Target environments**: edit the `environments` array.
 - **Headline / copy**: edit the JSX text in the hero and body `<section>`s.
 - **Homepage card**: edit the `Asset Tracking` entry in the `solutions` array in
   `app/page.js`.
@@ -111,9 +123,13 @@ npm run build   # passes; /solutions/asset-tracking is statically generated
 
 ## 📋 Follow-ups (optional)
 
-- [ ] Drop in a real `asset-tracking.jpg` hero image.
-- [ ] Add asset tracking to relevant industry pages via `<RelatedSolutions>`.
-- [ ] Create a case study once a tracking project is available.
+- [ ] Drop in a real `asset-tracking.jpg` hero image (warehouse/RFID scene).
+- [ ] Add asset tracking to relevant industry pages via `<RelatedSolutions>`
+      (manufacturing, commercial, mining, education).
+- [ ] Create a case study once a warehouse RFID or government asset-register project
+      is available.
+- [ ] Consider a separate page only if GPS vehicle tracking later warrants its own
+      product line.
 
 ---
 
