@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "automatic-door-systems",
     "lead-lag-controllers",
     "lora-telemetry-networks",
+    "asset-tracking",
   ];
 
   const industries = [

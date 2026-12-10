@@ -73,6 +73,13 @@ slot straight into the site.
   background, natural expressions, authentic teamwork, sophisticated blue + warm-gold lighting.
   **Do not imply these are actual ADMill employees.**
 
+### 7b. Asset tracking — `asset-tracking.jpg`
+- **Composition:** 4:3.
+- **Prompt:** Fleet telematics and asset-tracking installation — GPS tracking units, a vehicle
+  or plant equipment in a modern depot, with a monitoring dashboard (screen content not
+  readable) showing location maps and status. Technically credible hardware, restrained
+  navy-and-gold grading, clean professional composition.
+
 ### 8. Project portfolio — individual images
 - **Composition:** 4:3 each, consistent premium colour grade across the set.
 - **Subjects (one image each):** commercial electrical installation; generator + automatic
@@ -83,7 +90,7 @@ slot straight into the site.
 Production SVG set at `admill-landing-page/public/icons/`:
 `electrical-engineering.svg`, `renewable-energy.svg`, `building-management.svg`,
 `industrial-automation.svg`, `electronic-security.svg`, `fire-safety.svg`,
-`networking.svg`, `systems-integration.svg`.
+`networking.svg`, `systems-integration.svg`, `asset-tracking.svg`.
 Midnight navy (`#12233F`) strokes with champagne-gold (`#C6A24B`) accents, uniform 1.6px
 stroke weight on a 24×24 viewBox, transparent background, no text. Legible 24–64px.
 

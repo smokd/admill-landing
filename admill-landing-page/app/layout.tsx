@@ -163,6 +163,7 @@ export default function RootLayout({
               "Automatic Door Systems",
               "Lead and Lag Controllers",
               "LoRa Telemetry Networks",
+              "Asset Tracking",
             ].map((name) => ({
               "@type": "Offer",
               itemOffered: { "@type": "Service", name },

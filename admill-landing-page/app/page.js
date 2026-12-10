@@ -19,6 +19,7 @@ const solutionIcons = {
   "Automatic Door Systems": "/icons/automatic-door-systems.svg",
   "Lead & Lag Controllers": "/icons/lead-lag-controllers.svg",
   "LoRa Telemetry Networks": "/icons/lora-telemetry-networks.svg",
+  "Asset Tracking": "/icons/asset-tracking.svg",
 };
 
 const solutions = [
@@ -71,6 +72,11 @@ const solutions = [
     title: "LoRa Telemetry Networks",
     text: "Long-range, low-power wireless telemetry connecting remote pumps, tanks and meters to central monitoring.",
     tags: ["LoRaWAN", "Telemetry", "Remote Monitoring"], href: "/solutions/lora-telemetry-networks"
+  },
+  {
+    title: "Asset Tracking",
+    text: "GPS and telematics tracking for vehicles, plant and high-value equipment, with geofencing, reporting and alarm integration.",
+    tags: ["GPS Tracking", "Geofencing", "Telematics", "Fleet"], href: "/solutions/asset-tracking"
   }
 ];
 
@@ -297,7 +303,7 @@ export default function HomePage() {
               <input type="hidden" name="timestamp" value={formTimestamp} />
               <div className="grid md:grid-cols-2 gap-4"><div className="grid gap-1"><label htmlFor="name">Your name *</label><input id="name" name="name" required minLength={2} maxLength={100} autoComplete="name" className="border border-border-light px-4 py-3 rounded-md" /></div><div className="grid gap-1"><label htmlFor="company">Company</label><input id="company" name="company" maxLength={150} autoComplete="organization" className="border border-border-light px-4 py-3 rounded-md" /></div></div>
               <div className="grid md:grid-cols-2 gap-4"><div className="grid gap-1"><label htmlFor="email">Email *</label><input id="email" name="email" type="email" required maxLength={254} autoComplete="email" className="border border-border-light px-4 py-3 rounded-md" /></div><div className="grid gap-1"><label htmlFor="phone">Phone / WhatsApp</label><input id="phone" name="phone" maxLength={50} autoComplete="tel" className="border border-border-light px-4 py-3 rounded-md" /></div></div>
-              <div className="grid md:grid-cols-2 gap-4"><div className="grid gap-1"><label htmlFor="projectType">Project type</label><select id="projectType" name="projectType" className="border border-border-light px-4 py-3 rounded-md"><option value="">Select a project type</option>{['Electrical Engineering','Power & Energy','Generator / ATS','BMS / Building Automation','Industrial Automation','Electronic Security','Fire & Life Safety','Automatic Door Systems','Lead & Lag Controllers','LoRa Telemetry Networks','Systems Integration','Other'].map(x => <option key={x}>{x}</option>)}</select></div><div className="grid gap-1"><label htmlFor="projectStage">Project stage</label><select id="projectStage" name="projectStage" className="border border-border-light px-4 py-3 rounded-md"><option value="">Select a project stage</option>{['Concept','Design','Tender','Construction','Existing Facility Upgrade','Maintenance','Other'].map(x => <option key={x}>{x}</option>)}</select></div></div>
+              <div className="grid md:grid-cols-2 gap-4"><div className="grid gap-1"><label htmlFor="projectType">Project type</label><select id="projectType" name="projectType" className="border border-border-light px-4 py-3 rounded-md"><option value="">Select a project type</option>{['Electrical Engineering','Power & Energy','Generator / ATS','BMS / Building Automation','Industrial Automation','Electronic Security','Fire & Life Safety','Automatic Door Systems','Lead & Lag Controllers','LoRa Telemetry Networks','Asset Tracking','Systems Integration','Other'].map(x => <option key={x}>{x}</option>)}</select></div><div className="grid gap-1"><label htmlFor="projectStage">Project stage</label><select id="projectStage" name="projectStage" className="border border-border-light px-4 py-3 rounded-md"><option value="">Select a project stage</option>{['Concept','Design','Tender','Construction','Existing Facility Upgrade','Maintenance','Other'].map(x => <option key={x}>{x}</option>)}</select></div></div>
               <div className="grid gap-1"><label htmlFor="projectLocation">Project location</label><input id="projectLocation" name="projectLocation" maxLength={150} autoComplete="address-level2" className="border border-border-light px-4 py-3 rounded-md" /></div>
               <div className="grid gap-1"><label htmlFor="message">Project requirement *</label><textarea id="message" name="message" required minLength={10} maxLength={5000} rows={6} placeholder="Tell us about the project, problem or requirement" className="border border-border-light px-4 py-3 rounded-md" /></div>
               <button type="submit" disabled={!canSubmit || isSubmitting} className="bg-accent-red text-white px-6 py-4 rounded-full font-bold disabled:opacity-60">{isSubmitting ? "Sending…" : !canSubmit ? "Please wait…" : "Send Project Enquiry"}</button>

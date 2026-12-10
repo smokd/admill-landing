@@ -17,6 +17,7 @@ const solutionLinks = [
   { label: "Automatic Door Systems", href: "/solutions/automatic-door-systems", description: "Sliding, swing and revolving entrances" },
   { label: "Lead & Lag Controllers", href: "/solutions/lead-lag-controllers", description: "Pump and compressor sequencing controllers" },
   { label: "LoRa Telemetry Networks", href: "/solutions/lora-telemetry-networks", description: "Long-range wireless telemetry for remote assets" },
+  { label: "Asset Tracking", href: "/solutions/asset-tracking", description: "GPS vehicle, plant and equipment tracking" },
 ];
 
 const industryLinks = [
