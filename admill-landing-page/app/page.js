@@ -85,8 +85,8 @@ const industries = [
   ["Manufacturing", "Electrical infrastructure, automation, controls and monitoring for production facilities.", "/industries/manufacturing", "/manufacturing.jpg"],
   ["Commercial Buildings", "Integrated electrical, BMS, security and energy systems for modern facilities.", "/industries/commercial", "/commercial.jpg"],
   ["Healthcare", "Critical power, life safety, security and building systems where reliability matters.", "/industries/healthcare", "/healthcare.jpg"],
-  ["Education", "Campus-wide power, connectivity, security, automation and monitoring solutions.", "/industries/education", null],
-  ["Hospitality", "Guest safety, access, BMS and energy systems engineered around operational efficiency.", "/industries/hospitality", null]
+  ["Education", "Campus-wide power, connectivity, security, automation and monitoring solutions.", "/industries/education", "/education.jpg"],
+  ["Hospitality", "Guest safety, access, BMS and energy systems engineered around operational efficiency.", "/industries/hospitality", "/hospitality.jpg"]
 ];
 
 const process = [

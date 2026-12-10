@@ -146,13 +146,8 @@ matching query in section 1; existing assets need no search.
 - `commercial.jpg` — Commercial Buildings hero + homepage card
 - `healthcare.jpg` — Healthcare hero + homepage card
 - `bms-control-room.jpg` — homepage "In the field" card
-
-### Still placeholders — industries (2, reused on homepage cards)
-
-| Filename | Used by | Query |
-| --- | --- | --- |
-| `education.jpg` | `/industries/education` + homepage card | Education |
-| `hospitality.jpg` | `/industries/hospitality` + homepage card | Hospitality |
+- `education.jpg` — Education hero + homepage card (from the MTGS campus photo)
+- `hospitality.jpg` — Hospitality hero + homepage card
 
 ### Existing — no action
 
@@ -160,7 +155,7 @@ matching query in section 1; existing assets need no search.
 - `hh.png`, `lds.jpg`, `turn.png`, `board.webp`, `mtgs.jpg`, `byd-600x338.webp` — project cards
 - Logos, favicons, app icons and the solution icon SVGs
 
-**Total unique files still needed: 2** (`education.jpg`, `hospitality.jpg`).
+**Total unique files still needed: 0** — all image slots are filled ✅
 
 ---
 
