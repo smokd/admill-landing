@@ -30,6 +30,7 @@ Visit [http://localhost:3000](http://localhost:3000)
 
 ## 📋 Features
 
+- ✅ **Solutions Pages** - Per-capability pages, including Asset Tracking (`/solutions/asset-tracking`)
 - ✅ **SEO Optimized** - Structured data, meta tags, sitemap
 - ✅ **Contact Form** - Server-side email with Nodemailer
 - ✅ **Analytics** - Google Analytics + Matomo
