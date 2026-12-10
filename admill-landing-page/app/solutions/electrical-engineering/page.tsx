@@ -22,7 +22,7 @@ export default function ElectricalEngineeringPage() {
   return (
     <main className="min-h-screen bg-white text-neutral-900">
       <section className="relative overflow-hidden bg-neutral-950 px-6 py-24 text-white">
-        <div className="absolute inset-0"><Media ratio={null} tone="dark" label="Electrical Engineering" hint="electrical-engineering.jpg" className="h-full w-full" /></div>
+        <div className="absolute inset-0"><Media src="/electrical-engineering.jpg" alt="" ratio={null} tone="dark" className="h-full w-full" /></div>
         <div className="absolute inset-0 bg-neutral-950/80" />
         <div className="relative mx-auto max-w-6xl">
           <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-red-400">Electrical Engineering</p>

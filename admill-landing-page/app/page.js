@@ -231,10 +231,10 @@ export default function HomePage() {
             <div className="max-w-3xl mb-14"><p className="text-accent-red font-bold uppercase tracking-widest text-sm mb-3">In the field</p><h2 className="text-4xl lg:text-5xl font-bold mb-5">Engineered installations, documented.</h2><p className="text-lg text-muted-text">Representative photographs from electrical, energy and control projects across commercial and industrial facilities.</p></div>
             <div className="grid md:grid-cols-3 gap-7">
               {[
-                ["Switchgear and distribution", "electrical-switchroom.jpg"],
-                ["Solar and battery storage", "solar-storage.jpg"],
-                ["Control rooms and BMS", "bms-control-room.jpg"]
-              ].map(([label, hint]) => <figure key={hint}><Media label={label} hint={hint} ratio="4/3" tone="dark" /><figcaption className="mt-4 text-sm font-semibold">{label}</figcaption></figure>)}
+                ["Switchgear and distribution", "electrical-switchroom.jpg", "/electrical-switchroom.jpg"],
+                ["Solar and battery storage", "solar-storage.jpg", "/solar-storage.jpg"],
+                ["Control rooms and BMS", "bms-control-room.jpg", null]
+              ].map(([label, hint, src]) => <figure key={hint}><Media src={src} alt={label} label={label} hint={hint} ratio="4/3" tone="dark" /><figcaption className="mt-4 text-sm font-semibold">{label}</figcaption></figure>)}
             </div>
           </div>
         </section>
