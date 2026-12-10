@@ -121,7 +121,60 @@ stops them looking like stock.
 
 ---
 
-## 3. Avoiding recycled stock
+## 3. Missing-assets checklist
+
+Audit of every image slot on the site (as of December 2026). Every placeholder below has a
+matching query in section 1; existing assets need no search.
+
+### Already supplied ✅
+
+- `electrical-engineering.jpg` — Electrical Engineering hero
+- `power-energy.jpg` — Power & Energy hero
+- `lora-telemetry-networks.jpg` — LoRa Telemetry hero
+- `electrical-switchroom.jpg` — homepage "In the field" card
+- `solar-storage.jpg` — homepage "In the field" card
+
+### Still placeholders — solution page heroes (8)
+
+| Filename | Used by | Query |
+| --- | --- | --- |
+| `building-automation.jpg` | `/solutions/building-automation` | Building automation |
+| `industrial-automation.jpg` | `/solutions/industrial-automation` | Industrial automation |
+| `electronic-security.jpg` | `/solutions/electronic-security` | Electronic security |
+| `fire-life-safety.jpg` | `/solutions/fire-life-safety` | Fire & life safety |
+| `systems-integration.jpg` | `/solutions/systems-integration` | Systems integration |
+| `automatic-door-systems.jpg` | `/solutions/automatic-door-systems` | Automatic doors |
+| `lead-lag-controllers.jpg` | `/solutions/lead-lag-controllers` | Lead & lag controllers |
+| `asset-tracking.jpg` | `/solutions/asset-tracking` | Asset tracking |
+
+### Still placeholders — industries (6, reused on homepage cards)
+
+| Filename | Used by | Query |
+| --- | --- | --- |
+| `mining.jpg` | `/industries/mining` + homepage card | Mining |
+| `manufacturing.jpg` | `/industries/manufacturing` + homepage card | Manufacturing |
+| `commercial.jpg` | `/industries/commercial` + homepage card | Commercial |
+| `healthcare.jpg` | `/industries/healthcare` + homepage card | Healthcare |
+| `education.jpg` | `/industries/education` + homepage card | Education |
+| `hospitality.jpg` | `/industries/hospitality` + homepage card | Hospitality |
+
+### Still placeholder — homepage gallery (1)
+
+| Filename | Used by | Query |
+| --- | --- | --- |
+| `bms-control-room.jpg` | homepage "In the field" → Control rooms & BMS | BMS control room |
+
+### Existing — no action
+
+- `eng.jpg` — homepage hero (could be upgraded to a true 1920×1080)
+- `hh.png`, `lds.jpg`, `turn.png`, `board.webp`, `mtgs.jpg`, `byd-600x338.webp` — project cards
+- Logos, favicons, app icons and the solution icon SVGs
+
+**Total unique files still needed: 15** (8 solution heroes + 6 industries + 1 gallery).
+
+---
+
+## 4. Avoiding recycled stock
 
 1. Run each pick through **Google Lens / TinEye** and reject anything that appears on
    multiple stock sites.
