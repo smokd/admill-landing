@@ -72,3 +72,6 @@ Desktop.ini
 *.bak
 *.backup
 original_*
+
+# Local source-image drop folder (not part of the build)
+/img/
